@@ -1,0 +1,6 @@
+target/
+cdk.out/
+.node_modules/
+.env
+.idea/
+*.log
